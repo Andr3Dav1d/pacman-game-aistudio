@@ -1,0 +1,5 @@
+{
+  "name": "Retro Pac-Man Arcade",
+  "description": "A full-stack Pac-Man game with high scores, ghost AI, and a retro arcade aesthetic.",
+  "requestFramePermissions": []
+}
